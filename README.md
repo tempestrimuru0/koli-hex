@@ -40,6 +40,8 @@ This library is part of [koli](https://github.com/tempestrimuru0/koli) 0.2 and l
 
 To change it for your project, copy `hex.koli` next to your program and write `use "hex.koli"`.
 
+This file is written in koli alone. The version included in koli 0.2.2 gives the same results and is faster.
+
 ## Test
 
 `koli run tests/hex.koli` must print the text of `tests/hex.out`.
